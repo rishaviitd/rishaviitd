@@ -6,6 +6,6 @@
 
 - 📝 Visit my personal website [nirmata.dev](https://www.nirmata.dev/)
 
-- 📫 How to reach me **rishav01iitd@gmail.com**
+- 📫 You can reach me at **rishav01iitd@gmail.com**
 
 
