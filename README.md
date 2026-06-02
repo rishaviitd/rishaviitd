@@ -5,8 +5,6 @@
 
 - 📝 Visit my personal website [nirmata.dev](https://www.nirmata.dev/)
 
-- 💬 Ask me about **Machine Learning and Artificial Intelligence**
-
 - 📫 How to reach me **rishav01iitd@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
