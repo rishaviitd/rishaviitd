@@ -8,26 +8,26 @@
 
 <br>
 
-🎯 THINGS WHERE I HAVE WORKED AROUND SO FAR
+**🎯 THINGS WHERE I HAVE WORKED AROUND SO FAR**
 
-**🤖 AI AGENT**
+<u>**🤖 AI AGENT**</u>
 * Building production-grade Agentic RAG (Retrieval-Augmented Generation) applications
 * AI engineering architectures
 
-**🌐 TRANSFORMERS WORLD**
+<u>**🌐 TRANSFORMERS WORLD**</u>
 * State-of-the-Art (SOTA) Transformer architectures in Vision, Speech, and Text
 * Transformer inference optimizations (e.g., vLLM)
 * SFT (Supervised Fine-Tuning) for embedding models, rerankers, and LLMs
 
-**🎮 REINFORCEMENT LEARNING**
+<u>**🎮 REINFORCEMENT LEARNING**</u>
 * Application of Reinforcement Learning in games
 * RFT (Reinforcement Fine-Tuning) for Large Language Models
 
-**🛠️ DATA ENGINEERING**
+<u>**🛠️ DATA ENGINEERING**</u>
 * Architecting robust data engineering pipelines
 * Advanced database design and modeling
 
-**📊 DATA SCIENCE**
+<u>**📊 DATA SCIENCE**</u>
 * Supervised & Unsupervised Learning
 * Recommender Systems
 * Time Series Analysis
