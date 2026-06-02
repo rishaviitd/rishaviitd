@@ -11,7 +11,7 @@
 🎯 THINGS WHERE I HAVE WORKED AROUND SO FAR
 
 **🤖 AI AGENT**
-* Building production-grade RAG (Retrieval-Augmented Generation) applications
+* Building production-grade Agentic RAG (Retrieval-Augmented Generation) applications
 * AI engineering architectures
 
 **🌐 TRANSFORMERS WORLD**
@@ -29,7 +29,5 @@
 
 **📊 DATA SCIENCE**
 * Supervised & Unsupervised Learning
-* Deep Learning
 * Recommender Systems
-* Advanced Metrics and Evaluation
 * Time Series Analysis
