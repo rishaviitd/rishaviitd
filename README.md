@@ -8,7 +8,7 @@
 
 <br>
 
-## 🎯 LEARNING GOALS & EXPERTISE
+🎯 THINGS WHERE I HAVE WORKED AROUND SO FAR
 
 **🤖 AI AGENT**
 * Building production-grade RAG (Retrieval-Augmented Generation) applications
