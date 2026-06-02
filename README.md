@@ -3,15 +3,11 @@
 <img align="right" alt="Coding" width="400" src="https://assets-global.website-files.com/62c5e1c570a69bd637d2dcca/630e75c1f4d0027241aaa300_2.%20Product.png">
 
 
-- 📝 I sometimes write articles on [https://medium.com/@rishav01iitd](https://medium.com/@rishav01iitd)
+- 📝 I sometimes write articles on [nirmata.dev](https://www.nirmata.dev/)
 
 - 💬 Ask me about **Machine Learning and Artificial Intelligence**
 
 - 📫 How to reach me **rishav01iitd@gmail.com**
-
-- 📄 Know about my experiences [https://drive.google.com/drive/folders/11OIHaYWRshjIHVmaj2yRjUC2Pio18RiE?usp=sharing](https://drive.google.com/drive/folders/11OIHaYWRshjIHVmaj2yRjUC2Pio18RiE?usp=sharing)
-
-- ⚡ Fun fact **The eeriest prediction I made that later came true was that France would lose the FIFA finals against Argentina.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
