@@ -3,7 +3,7 @@
 <img align="right" alt="Coding" width="400" src="https://assets-global.website-files.com/62c5e1c570a69bd637d2dcca/630e75c1f4d0027241aaa300_2.%20Product.png">
 
 
-- 📝 I sometimes write articles on [nirmata.dev](https://www.nirmata.dev/)
+- 📝 Visit my personal website [nirmata.dev](https://www.nirmata.dev/)
 
 - 💬 Ask me about **Machine Learning and Artificial Intelligence**
 
