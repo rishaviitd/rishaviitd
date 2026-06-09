@@ -24,8 +24,8 @@
 * SFT (Supervised Fine-Tuning) for embedding models, rerankers, and LLMs
 
 <u>**🎮 REINFORCEMENT LEARNING**</u>
-* Application of Reinforcement Learning in games
-* RFT (Reinforcement Fine-Tuning) for Large Language Models
+* Application of Reinforcement Learning in games [https://www.kaggle.com/competitions/orbit-wars]
+* RFT (Reinforcement Fine-Tuning) for Large Language Models [https://www.kaggle.com/competitions/nvidia-nemotron-model-reasoning-challenge]
 
 <u>**🛠️ DATA ENGINEERING**</u>
 * Architecting robust data engineering pipelines
