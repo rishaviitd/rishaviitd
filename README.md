@@ -15,7 +15,7 @@
 **🎯 THINGS WHERE I HAVE WORKED AROUND SO FAR**
 
 <u>**🤖 AI AGENT**</u>
-* Building production-grade Agentic RAG (Retrieval-Augmented Generation) applications
+* Building production-grade Agentic RAG (Retrieval-Augmented Generation) applications [https://www.kaggle.com/competitions/llm-agentic-legal-information-retrieval/overview]
 * AI engineering architectures
 
 <u>**🌐 TRANSFORMERS WORLD**</u>
