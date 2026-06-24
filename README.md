@@ -6,8 +6,8 @@
     <td align="center">
       <img alt="Coding" width="400" src="https://assets-global.website-files.com/62c5e1c570a69bd637d2dcca/630e75c1f4d0027241aaa300_2.%20Product.png">
       <br><br>
-      📝 Visit my website: <a href="https://www.nirmata.dev/"><b>nirmata.dev</b></a><br>
-      📫 Email me at: <b>rishav01iitd@gmail.com</b>
+      Visit my website: <a href="https://www.nirmata.dev/"><b>nirmata.dev</b></a><br>
+      Email me at: <b>rishav01iitd@gmail.com</b>
     </td>
   </tr>
 </table>
