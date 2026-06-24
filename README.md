@@ -15,7 +15,7 @@
 **🎯 THINGS WHERE I HAVE WORKED AROUND SO FAR**
 
 <u>**🤖 AI AGENT**</u>
-* Building production-grade Agentic RAG (Retrieval-Augmented Generation) applications [https://www.kaggle.com/competitions/llm-agentic-legal-information-retrieval/overview]
+* Building production-grade Agentic RAG (Retrieval-Augmented Generation) applications 
 * AI engineering architectures
 
 <u>**🌐 TRANSFORMERS WORLD**</u>
@@ -24,8 +24,8 @@
 * SFT (Supervised Fine-Tuning) for embedding models, rerankers, and LLMs
 
 <u>**🎮 REINFORCEMENT LEARNING**</u>
-* Application of Reinforcement Learning in games [https://www.kaggle.com/competitions/orbit-wars]
-* RFT (Reinforcement Fine-Tuning) for Large Language Models [https://www.kaggle.com/competitions/nvidia-nemotron-model-reasoning-challenge]
+* Application of Reinforcement Learning in games 
+* RFT (Reinforcement Fine-Tuning) for Large Language Models 
 
 <u>**🛠️ DATA ENGINEERING**</u>
 * Architecting robust data engineering pipelines
