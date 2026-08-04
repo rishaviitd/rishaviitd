@@ -25,13 +25,8 @@
 
 <u>**REINFORCEMENT LEARNING**</u>
 * Application of Reinforcement Learning in games 
-* RFT (Reinforcement Fine-Tuning) for Large Language Models 
-
-<u>**DATA ENGINEERING**</u>
-* Architecting robust data engineering pipelines
-* Advanced database design and modeling
+* GRPO In Large Language Models (LLMs)
 
 <u>**DATA SCIENCE**</u>
 * Supervised & Unsupervised Learning
 * Recommender Systems
-* Time Series Analysis
