@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="hero.svg" width="100%" alt="Rishav Kumar, Data Scientist, IIT Delhi 2025">
+  <img src="ui.svg" width="100%" alt="Rishav Kumar, Data Scientist, IIT Delhi 2025">
 </p>
 
 <p align="center">
